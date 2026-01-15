@@ -1,0 +1,3425 @@
+{
+  "products": {
+    "nome:piercing barbell titânio rosca interna lapidada - dourado, 1.6x16x5cor:douradotamanho:1.6x16x5": {
+      "nome": "Piercing Barbell Titânio Rosca Interna Lapidada - Dourado, 1.6x16x5Cor:DouradoTamanho:1.6x16x5",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x16x5"
+      },
+      "preco_unitario": 20.0,
+      "quantidade": 2,
+      "subtotal": 40.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-barbell-titanio-rosca-interna-lapidada/?attribute_cor=Dourado&attribute_tamanho=1.6x16x5",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077233"
+    },
+    "nome:piercing labret titânio flor detalhado - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Flor Detalhado - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 20.0,
+      "quantidade": 4,
+      "subtotal": 80.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-flor-detalhado/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077255"
+    },
+    "nome:piercing labret titânio flor detalhado - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Flor Detalhado - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 22.0,
+      "quantidade": 4,
+      "subtotal": 88.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-flor-detalhado/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077260"
+    },
+    "nome:anel folheado a platina estilo v - dourado, 14cor:douradotamanho:14": {
+      "nome": "Anel Folheado A Platina Estilo V - Dourado, 14Cor:DouradoTamanho:14",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "14"
+      },
+      "preco_unitario": 13.5,
+      "quantidade": 1,
+      "subtotal": 13.5,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/anel-folheado-a-platina-estilo-v/?attribute_cor=Dourado&attribute_tamanho=14",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077266"
+    },
+    "nome:anel folheado a platina ondulado - dourado, 14cor:douradotamanho:14": {
+      "nome": "Anel Folheado A Platina Ondulado - Dourado, 14Cor:DouradoTamanho:14",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "14"
+      },
+      "preco_unitario": 10.5,
+      "quantidade": 1,
+      "subtotal": 10.5,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/anel-folheado-a-platina-ondulado/?attribute_cor=Dourado&attribute_tamanho=14",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077269"
+    },
+    "nome:piercing labret titânio quadrado  zircônias - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Quadrado  Zircônias - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 30.0,
+      "quantidade": 1,
+      "subtotal": 30.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-quadrado-zirconias-2/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077274"
+    },
+    "nome:piercing labret titânio quadrado  zircônias - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Quadrado  Zircônias - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 28.0,
+      "quantidade": 1,
+      "subtotal": 28.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-quadrado-zirconias-2/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077277"
+    },
+    "nome:piercing argola titânio umbigo 5 zircônia cravejada - natural, 1.6x10cor:naturaltamanho:1.6x10": {
+      "nome": "Piercing Argola Titânio Umbigo 5 Zircônia Cravejada - Natural, 1.6x10Cor:NaturalTamanho:1.6x10",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x10"
+      },
+      "preco_unitario": 36.0,
+      "quantidade": 1,
+      "subtotal": 36.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-titanio-umbigo-5-zirconia-cravejada/?attribute_cor=Natural&attribute_tamanho=1.6x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077285"
+    },
+    "nome:piercing argola titânio umbigo 5 zircônia cravejada - dourado, 1.6x10cor:douradotamanho:1.6x10": {
+      "nome": "Piercing Argola Titânio Umbigo 5 Zircônia Cravejada - Dourado, 1.6x10Cor:DouradoTamanho:1.6x10",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x10"
+      },
+      "preco_unitario": 38.0,
+      "quantidade": 1,
+      "subtotal": 38.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-titanio-umbigo-5-zirconia-cravejada/?attribute_cor=Dourado&attribute_tamanho=1.6x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077288"
+    },
+    "nome:piercing labret titânio zircônia coração - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Zircônia Coração - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 28.0,
+      "quantidade": 2,
+      "subtotal": 56.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077290"
+    },
+    "nome:piercing labret titânio zircônia coração - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Zircônia Coração - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 30.0,
+      "quantidade": 2,
+      "subtotal": 60.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077293"
+    },
+    "nome:piercing topo titânio para microdermal swarovski - azul claro, 5mmcor:azul clarotamanho:5mm": {
+      "nome": "Piercing Topo Titânio Para Microdermal Swarovski - Azul Claro, 5mmCor:Azul ClaroTamanho:5mm",
+      "sku": "",
+      "variacao": {
+        "cor": "azul claro",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "5mm"
+      },
+      "preco_unitario": 6.0,
+      "quantidade": 1,
+      "subtotal": 6.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-topo-titanio-para-microdermal-zirconia/?attribute_cor=Azul+Claro&attribute_tamanho=5mm",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077301"
+    },
+    "nome:piercing topo titânio para microdermal swarovski - azul claro, 3mmcor:azul clarotamanho:3mm": {
+      "nome": "Piercing Topo Titânio Para Microdermal Swarovski - Azul Claro, 3mmCor:Azul ClaroTamanho:3mm",
+      "sku": "",
+      "variacao": {
+        "cor": "azul claro",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "3mm"
+      },
+      "preco_unitario": 6.0,
+      "quantidade": 1,
+      "subtotal": 6.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-topo-titanio-para-microdermal-zirconia/?attribute_cor=Azul+Claro&attribute_tamanho=3mm",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077307"
+    },
+    "nome:piercing labret titânio trio zircônia - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Trio Zircônia - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 26.0,
+      "quantidade": 1,
+      "subtotal": 26.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-trio-zirconia/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077309"
+    },
+    "nome:piercing labret titânio cobra - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Cobra - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 20.0,
+      "quantidade": 5,
+      "subtotal": 100.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-cobra/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077318"
+    },
+    "nome:piercing labret titânio cobra - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Cobra - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 22.0,
+      "quantidade": 2,
+      "subtotal": 44.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-cobra/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077320"
+    },
+    "nome:piercing argola titânio segmento articulado bolinhas - natural, 1.2x10cor:naturaltamanho:1.2x10": {
+      "nome": "Piercing Argola Titânio Segmento Articulado Bolinhas - Natural, 1.2x10Cor:NaturalTamanho:1.2x10",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10"
+      },
+      "preco_unitario": 28.0,
+      "quantidade": 1,
+      "subtotal": 28.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-titanio-segmento-articulado-bolinhas-3/?attribute_cor=Natural&attribute_tamanho=1.2x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077322"
+    },
+    "nome:piercing argola titânio segmento articulado 2 fileira liso - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Argola Titânio Segmento Articulado 2 Fileira Liso - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 16.0,
+      "quantidade": 1,
+      "subtotal": 16.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077324"
+    },
+    "nome:piercing labret titânio coração - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Coração - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 28.0,
+      "quantidade": 2,
+      "subtotal": 56.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-coracao-2/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077332"
+    },
+    "nome:piercing labret titânio coração - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Coração - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 30.0,
+      "quantidade": 2,
+      "subtotal": 60.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-coracao-2/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077334"
+    },
+    "nome:piercing labret titânio onda com zircônia cravejada - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Onda Com Zircônia Cravejada - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 40.0,
+      "quantidade": 1,
+      "subtotal": 40.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-onda-com-zirconia-cravejada/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077336"
+    },
+    "nome:piercing labret titânio onda com zircônia cravejada - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Onda Com Zircônia Cravejada - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 42.0,
+      "quantidade": 1,
+      "subtotal": 42.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-onda-com-zirconia-cravejada/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077338"
+    },
+    "nome:piercing labret titânio flor 4 pétalas zircônia - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Flor 4 Pétalas Zircônia - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 28.0,
+      "quantidade": 4,
+      "subtotal": 112.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077342"
+    },
+    "nome:piercing labret titânio flor 4 pétalas zircônia - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Flor 4 Pétalas Zircônia - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 30.0,
+      "quantidade": 3,
+      "subtotal": 90.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077344"
+    },
+    "nome:piercing labret titânio coração liso rosca interna - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Coração Liso Rosca Interna - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 10.0,
+      "quantidade": 2,
+      "subtotal": 20.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-coracao-rosca-interna/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077346"
+    },
+    "nome:piercing labret titânio quatro zircônias - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Quatro Zircônias - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 32.0,
+      "quantidade": 1,
+      "subtotal": 32.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-quatro-zirconias/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077348"
+    },
+    "nome:piercing labret titânio quatro zircônias - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Quatro Zircônias - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 34.0,
+      "quantidade": 2,
+      "subtotal": 68.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-quatro-zirconias/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077350"
+    },
+    "nome:piercing labret titânio olho zircônia - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Olho Zircônia - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 26.0,
+      "quantidade": 2,
+      "subtotal": 52.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-olho-zirconia-3/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077352"
+    },
+    "nome:piercing labret titânio olho zircônia - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Olho Zircônia - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 28.0,
+      "quantidade": 3,
+      "subtotal": 84.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-olho-zirconia-3/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077358"
+    },
+    "nome:piercing labret push pin titânio zircônia - natural, 1.0x8x2cor:naturaltamanho:1.0x8x2": {
+      "nome": "Piercing Labret Push Pin Titânio Zircônia - Natural, 1.0x8x2Cor:NaturalTamanho:1.0x8x2",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.0x8x2"
+      },
+      "preco_unitario": 10.0,
+      "quantidade": 54,
+      "subtotal": 540.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077360"
+    },
+    "nome:piercing labret push pin titânio zircônia - dourado, 1.0x8x2cor:douradotamanho:1.0x8x2": {
+      "nome": "Piercing Labret Push Pin Titânio Zircônia - Dourado, 1.0x8x2Cor:DouradoTamanho:1.0x8x2",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.0x8x2"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 20,
+      "subtotal": 240.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077362"
+    },
+    "nome:piercing meia argola titânio segmento articulado zircônia - natural/branco, 1.0x8cor:natural/brancotamanho:1.0x8": {
+      "nome": "Piercing Meia Argola Titânio Segmento Articulado Zircônia - Natural/Branco, 1.0x8Cor:Natural/BrancoTamanho:1.0x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural/branco",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.0x8"
+      },
+      "preco_unitario": 52.0,
+      "quantidade": 5,
+      "subtotal": 260.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-meia-argola-titanio-segmento-articulado-zirconia-2/?attribute_cor=Natural%2FBranco&attribute_tamanho=1.0x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077378"
+    },
+    "nome:piercing meia argola titânio segmento articulado zircônia - natural/branco, 1.2x10cor:natural/brancotamanho:1.2x10": {
+      "nome": "Piercing Meia Argola Titânio Segmento Articulado Zircônia - Natural/Branco, 1.2x10Cor:Natural/BrancoTamanho:1.2x10",
+      "sku": "",
+      "variacao": {
+        "cor": "natural/branco",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10"
+      },
+      "preco_unitario": 44.0,
+      "quantidade": 2,
+      "subtotal": 88.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-meia-argola-titanio-segmento-articulado-zirconia-2/?attribute_cor=Natural%2FBranco&attribute_tamanho=1.2x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077381"
+    },
+    "nome:piercing meia argola titânio segmento articulado zircônia - dourado/branco, 1.2x10cor:dourado/brancotamanho:1.2x10": {
+      "nome": "Piercing Meia Argola Titânio Segmento Articulado Zircônia - Dourado/Branco, 1.2x10Cor:Dourado/BrancoTamanho:1.2x10",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado/branco",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10"
+      },
+      "preco_unitario": 46.0,
+      "quantidade": 2,
+      "subtotal": 92.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-meia-argola-titanio-segmento-articulado-zirconia-2/?attribute_cor=Dourado%2FBranco&attribute_tamanho=1.2x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077384"
+    },
+    "nome:piercing meia argola titânio segmento articulado zircônia - dourado/branco, 1.0x8cor:dourado/brancotamanho:1.0x8": {
+      "nome": "Piercing Meia Argola Titânio Segmento Articulado Zircônia - Dourado/Branco, 1.0x8Cor:Dourado/BrancoTamanho:1.0x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado/branco",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.0x8"
+      },
+      "preco_unitario": 54.0,
+      "quantidade": 5,
+      "subtotal": 270.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-meia-argola-titanio-segmento-articulado-zirconia-2/?attribute_cor=Dourado%2FBranco&attribute_tamanho=1.0x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077386"
+    },
+    "nome:piercing argola segmento articulado titânio zircônia - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Argola Segmento Articulado Titânio Zircônia - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 50.0,
+      "quantidade": 2,
+      "subtotal": 100.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmento-articulado-titanio-zirconia/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077394"
+    },
+    "nome:piercing argola segmento articulado titânio zircônia - natural, 1.2x10cor:naturaltamanho:1.2x10": {
+      "nome": "Piercing Argola Segmento Articulado Titânio Zircônia - Natural, 1.2x10Cor:NaturalTamanho:1.2x10",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10"
+      },
+      "preco_unitario": 58.0,
+      "quantidade": 1,
+      "subtotal": 58.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmento-articulado-titanio-zirconia/?attribute_cor=Natural&attribute_tamanho=1.2x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077397"
+    },
+    "nome:piercing argola segmento articulado titânio zircônia - dourado, 1.2x10cor:douradotamanho:1.2x10": {
+      "nome": "Piercing Argola Segmento Articulado Titânio Zircônia - Dourado, 1.2x10Cor:DouradoTamanho:1.2x10",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10"
+      },
+      "preco_unitario": 60.0,
+      "quantidade": 1,
+      "subtotal": 60.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmento-articulado-titanio-zirconia/?attribute_cor=Dourado&attribute_tamanho=1.2x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077399"
+    },
+    "nome:piercing argola segmento articulado titânio zircônia - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Argola Segmento Articulado Titânio Zircônia - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 52.0,
+      "quantidade": 2,
+      "subtotal": 104.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmento-articulado-titanio-zirconia/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077401"
+    },
+    "nome:piercing labret titânio flor zircônia - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Flor Zircônia - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 20.0,
+      "quantidade": 5,
+      "subtotal": 100.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077402"
+    },
+    "nome:piercing labret titânio flor zircônia - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Flor Zircônia - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 22.0,
+      "quantidade": 2,
+      "subtotal": 44.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077404"
+    },
+    "nome:piercing labret titânio coração zircônia cravejada - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Coração Zircônia Cravejada - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 38.0,
+      "quantidade": 1,
+      "subtotal": 38.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-coracao-zirconia-cravejada-3/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077410"
+    },
+    "nome:taper piercing aço cirúrgico - rosca 1,0, açotamanho:rosca 1,0cor:aço": {
+      "nome": "Taper Piercing Aço Cirúrgico - rosca 1,0, Açotamanho:rosca 1,0cor:Aço",
+      "sku": "",
+      "variacao": {
+        "cor": "aço",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "rosca 1,0"
+      },
+      "preco_unitario": 2.0,
+      "quantidade": 16,
+      "subtotal": 32.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/taper-piercing-aco-cirurgico/?attribute_tamanho=rosca+1%2C0&attribute_cor=A%C3%A7o",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077418"
+    },
+    "nome:colar folheado platina cruz zircônia cravejada - dourada, médiocor:douradatamanho:médio": {
+      "nome": "Colar Folheado Platina Cruz Zircônia Cravejada - Dourada, MédioCor:DouradaTamanho:Médio",
+      "sku": "",
+      "variacao": {
+        "cor": "dourada",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "médio"
+      },
+      "preco_unitario": 43.0,
+      "quantidade": 1,
+      "subtotal": 43.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/colar-folheado-platina-cruz-zirconia-cravejada/?attribute_cor=Dourada&attribute_tamanho=M%C3%A9dio",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077432"
+    },
+    "nome:haste para labret titânio - natural, 6mmcor:naturaltamanho:6mm": {
+      "nome": "Haste Para Labret Titânio - Natural, 6mmCor:NaturalTamanho:6mm",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "6mm"
+      },
+      "preco_unitario": 2.4,
+      "quantidade": 16,
+      "subtotal": 38.4,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077443"
+    },
+    "nome:haste para labret titânio - dourado, 6mmcor:douradotamanho:6mm": {
+      "nome": "Haste Para Labret Titânio - Dourado, 6mmCor:DouradoTamanho:6mm",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "6mm"
+      },
+      "preco_unitario": 3.6,
+      "quantidade": 16,
+      "subtotal": 57.6,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077445"
+    },
+    "nome:haste para labret titânio - dourado, 8mmcor:douradotamanho:8mm": {
+      "nome": "Haste Para Labret Titânio - Dourado, 8mmCor:DouradoTamanho:8mm",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "8mm"
+      },
+      "preco_unitario": 3.6,
+      "quantidade": 21,
+      "subtotal": 75.60000000000001,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/haste-para-labret-titanio/?attribute_cor=Dourado&attribute_tamanho=8mm",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077450"
+    },
+    "nome:piercing ferradura  bioflex - natural, 1.2x8x3cor:naturaltamanho:1.2x8x3": {
+      "nome": "Piercing Ferradura  Bioflex - Natural, 1.2x8x3Cor:NaturalTamanho:1.2x8x3",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x3"
+      },
+      "preco_unitario": 2.0,
+      "quantidade": 2,
+      "subtotal": 4.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-ferradura-bioflex/?attribute_cor=Natural&attribute_tamanho=1.2x8x3",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077452"
+    },
+    "nome:piercing banana bioflex - natural, 1.6x10x4/6cor:naturaltamanho:1.6x10x4/6": {
+      "nome": "Piercing Banana Bioflex - Natural, 1.6x10x4/6Cor:NaturalTamanho:1.6x10x4/6",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x10x4/6"
+      },
+      "preco_unitario": 2.0,
+      "quantidade": 4,
+      "subtotal": 8.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-banana-bioflex/?attribute_cor=Natural&attribute_tamanho=1.6x10x4%2F6",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077454"
+    },
+    "nome:piercing meia argola titânio segmento articulado zircônia - natural/branco, 1.2x8cor:natural/brancotamanho:1.2x8": {
+      "nome": "Piercing Meia Argola Titânio Segmento Articulado Zircônia - Natural/Branco, 1.2x8Cor:Natural/BrancoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural/branco",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 38.0,
+      "quantidade": 2,
+      "subtotal": 76.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-meia-argola-titanio-segmento-articulado-zirconia-2/?attribute_cor=Natural%2FBranco&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077457"
+    },
+    "nome:piercing labret titânio ponto de luz com pingente - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Ponto de Luz Com Pingente - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 20.0,
+      "quantidade": 2,
+      "subtotal": 40.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-ponto-de-luz-com-pingente/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077470"
+    },
+    "nome:piercing labret push pin titânio zircônia - dourado, 1.2x8x2cor:douradotamanho:1.2x8x2": {
+      "nome": "Piercing Labret Push Pin Titânio Zircônia - Dourado, 1.2x8x2Cor:DouradoTamanho:1.2x8x2",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x2"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 10,
+      "subtotal": 120.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-push-pin-titanio-zirconia/?attribute_cor=Dourado&attribute_tamanho=1.2x8x2",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077473"
+    },
+    "nome:piercing labret bioflex - bioflex, 1.2x10x3cor:bioflextamanho:1.2x10x3": {
+      "nome": "Piercing Labret Bioflex - Bioflex, 1.2x10x3Cor:BioflexTamanho:1.2x10x3",
+      "sku": "",
+      "variacao": {
+        "cor": "bioflex",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10x3"
+      },
+      "preco_unitario": 2.0,
+      "quantidade": 4,
+      "subtotal": 8.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-bioflex/?attribute_cor=Bioflex&attribute_tamanho=1.2x10x3",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077475"
+    },
+    "nome:piercing labret titânio rosca interna ponto de luz zircônia - natural, 1.2x6x2cor:naturaltamanho:1.2x6x2": {
+      "nome": "Piercing Labret Titânio Rosca Interna Ponto De Luz Zircônia - Natural, 1.2x6x2Cor:NaturalTamanho:1.2x6x2",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x6x2"
+      },
+      "preco_unitario": 10.0,
+      "quantidade": 8,
+      "subtotal": 80.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-rosca-interna-ponto-de-luz-zirconia/?attribute_cor=Natural&attribute_tamanho=1.2x6x2",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077482"
+    },
+    "nome:piercing labret titânio rosca interna ponto de luz zircônia - natural, 1.2x8x3cor:naturaltamanho:1.2x8x3": {
+      "nome": "Piercing Labret Titânio Rosca Interna Ponto De Luz Zircônia - Natural, 1.2x8x3Cor:NaturalTamanho:1.2x8x3",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x3"
+      },
+      "preco_unitario": 10.0,
+      "quantidade": 21,
+      "subtotal": 210.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077484"
+    },
+    "nome:piercing labret titânio galho zircônia - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Galho Zircônia - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 56.0,
+      "quantidade": 2,
+      "subtotal": 112.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-galho-zirconia/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077487"
+    },
+    "nome:piercing meia argola titânio segmento articulado zircônia - dourado/branco, 1.2x8cor:dourado/brancotamanho:1.2x8": {
+      "nome": "Piercing Meia Argola Titânio Segmento Articulado Zircônia - Dourado/Branco, 1.2x8Cor:Dourado/BrancoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado/branco",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 40.0,
+      "quantidade": 2,
+      "subtotal": 80.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-meia-argola-titanio-segmento-articulado-zirconia-2/?attribute_cor=Dourado%2FBranco&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077489"
+    },
+    "nome:piercing labret titâno rosca interna - natural, 1.2x8x2.5cor:naturaltamanho:1.2x8x2.5": {
+      "nome": "Piercing Labret Titâno Rosca Interna - Natural, 1.2x8x2.5Cor:NaturalTamanho:1.2x8x2.5",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x2.5"
+      },
+      "preco_unitario": 6.0,
+      "quantidade": 5,
+      "subtotal": 30.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titano-rosca-interna/?attribute_cor=Natural&attribute_tamanho=1.2x8x2.5",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077491"
+    },
+    "nome:piercing labret titânio cluster zircônias cravejadas - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Cluster Zircônias Cravejadas - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 34.0,
+      "quantidade": 1,
+      "subtotal": 34.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-cluster-zirconias-cravejadas-4/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077494"
+    },
+    "nome:piercing labret titânio rosca interna ponto de luz zircônia - dourado, 1.2x8x3cor:douradotamanho:1.2x8x3": {
+      "nome": "Piercing Labret Titânio Rosca Interna Ponto De Luz Zircônia - Dourado, 1.2x8x3Cor:DouradoTamanho:1.2x8x3",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x3"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 10,
+      "subtotal": 120.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-rosca-interna-ponto-de-luz-zirconia/?attribute_cor=Dourado&attribute_tamanho=1.2x8x3",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077496"
+    },
+    "nome:piercing labret titânio rosca interna ponto de luz zircônia - dourado, 1.2x8x2cor:douradotamanho:1.2x8x2": {
+      "nome": "Piercing Labret Titânio Rosca Interna Ponto De Luz Zircônia - Dourado, 1.2x8x2Cor:DouradoTamanho:1.2x8x2",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x2"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 4,
+      "subtotal": 48.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-rosca-interna-ponto-de-luz-zirconia/?attribute_cor=Dourado&attribute_tamanho=1.2x8x2",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077498"
+    },
+    "nome:piercing labret titânio rosca interna ponto de luz zircônia - natural, 1.2x8x2cor:naturaltamanho:1.2x8x2": {
+      "nome": "Piercing Labret Titânio Rosca Interna Ponto De Luz Zircônia - Natural, 1.2x8x2Cor:NaturalTamanho:1.2x8x2",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x2"
+      },
+      "preco_unitario": 10.0,
+      "quantidade": 5,
+      "subtotal": 50.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077500"
+    },
+    "nome:piercing coração titânio segmento articulado zircônia cravejadacor:naturaltamanho:1.2x10lado:direito": {
+      "nome": "Piercing Coração Titânio Segmento Articulado Zircônia CravejadaCor:NaturalTamanho:1.2x10Lado:Direito",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10"
+      },
+      "preco_unitario": 42.0,
+      "quantidade": 1,
+      "subtotal": 42.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077502"
+    },
+    "nome:piercing coração titânio segmento articulado zircônia cravejadacor:naturaltamanho:1.2x10 esqlado:esquerdo": {
+      "nome": "Piercing Coração Titânio Segmento Articulado Zircônia CravejadaCor:NaturalTamanho:1.2x10 esqLado:Esquerdo",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10 esq"
+      },
+      "preco_unitario": 40.0,
+      "quantidade": 2,
+      "subtotal": 80.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-coracao-titanio-segmento-articulado-zirconia-cravejada-2/?attribute_cor=Natural&attribute_tamanho=1.2x10+esq&attribute_lado=Esquerdo",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077504"
+    },
+    "nome:piercing coração titânio segmento articulado zircônia cravejadacor:douradotamanho:1.2x10 esqlado:esquerdo": {
+      "nome": "Piercing Coração Titânio Segmento Articulado Zircônia CravejadaCor:DouradoTamanho:1.2x10 esqLado:Esquerdo",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10 esq"
+      },
+      "preco_unitario": 42.0,
+      "quantidade": 1,
+      "subtotal": 42.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077506"
+    },
+    "nome:piercing minibarbell curvo titânio flor 9 zircônias - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Minibarbell Curvo Titânio Flor 9 Zircônias - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 38.0,
+      "quantidade": 1,
+      "subtotal": 38.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-minibarbell-curvo-titanio-flor-9-zirconias/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077512"
+    },
+    "nome:piercing nostril bioflex - natural, 0.8x7cor:naturaltamanho:0.8x7": {
+      "nome": "Piercing Nostril Bioflex - Natural, 0.8x7Cor:NaturalTamanho:0.8x7",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "0.8x7"
+      },
+      "preco_unitario": 2.0,
+      "quantidade": 6,
+      "subtotal": 12.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-nostril-bioflex/?attribute_cor=Natural&attribute_tamanho=0.8x7",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077521"
+    },
+    "nome:piercing barbell bioflex - natural, 1.6x16x5/5cor:naturaltamanho:1.6x16x5/5": {
+      "nome": "Piercing Barbell Bioflex - Natural, 1.6x16x5/5Cor:NaturalTamanho:1.6x16x5/5",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x16x5/5"
+      },
+      "preco_unitario": 2.0,
+      "quantidade": 6,
+      "subtotal": 12.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-barbell-bioflex/?attribute_cor=Natural&attribute_tamanho=1.6x16x5%2F5",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077533"
+    },
+    "nome:piercing argola segmento articulado titânio zircônia 2 fileiras - natural, 1.2x10cor:naturaltamanho:1.2x10": {
+      "nome": "Piercing Argola Segmento Articulado Titânio Zircônia 2 Fileiras - Natural, 1.2x10Cor:NaturalTamanho:1.2x10",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10"
+      },
+      "preco_unitario": 72.0,
+      "quantidade": 1,
+      "subtotal": 72.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmento-articulado-titanio-zirconia-2-fileiras/?attribute_cor=Natural&attribute_tamanho=1.2x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077540"
+    },
+    "nome:piercing argola segmento articulado titânio zircônia 2 fileiras - dourado, 1.2x10cor:douradotamanho:1.2x10": {
+      "nome": "Piercing Argola Segmento Articulado Titânio Zircônia 2 Fileiras - Dourado, 1.2x10Cor:DouradoTamanho:1.2x10",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10"
+      },
+      "preco_unitario": 74.0,
+      "quantidade": 1,
+      "subtotal": 74.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmento-articulado-titanio-zirconia-2-fileiras/?attribute_cor=Dourado&attribute_tamanho=1.2x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077543"
+    },
+    "nome:piercing argola segmentada titânio 1 fileira zircônia cravejada - natural, 1.2x0.8x8cor:naturaltamanho:1.2x0.8x8": {
+      "nome": "Piercing Argola Segmentada Titânio 1 Fileira Zircônia Cravejada - Natural, 1.2x0.8x8Cor:NaturalTamanho:1.2x0.8x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x0.8x8"
+      },
+      "preco_unitario": 38.0,
+      "quantidade": 3,
+      "subtotal": 114.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmentada-titanio-1-fileira-zirconia-cravejada/?attribute_cor=Natural&attribute_tamanho=1.2x0.8x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077551"
+    },
+    "nome:piercing argola titânio segmento articulado zircônia retangular cravejada - natural, 1.2x10cor:naturaltamanho:1.2x10": {
+      "nome": "Piercing Argola Titânio Segmento Articulado Zircônia Retangular Cravejada - Natural, 1.2x10Cor:NaturalTamanho:1.2x10",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10"
+      },
+      "preco_unitario": 90.0,
+      "quantidade": 1,
+      "subtotal": 90.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-titanio-segmento-articulado-zirconia-retangular-cravejada/?attribute_cor=Natural&attribute_tamanho=1.2x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077558"
+    },
+    "nome:piercing meia argola titânio segmento articulado - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Meia Argola Titânio Segmento Articulado - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 14.0,
+      "quantidade": 2,
+      "subtotal": 28.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077562"
+    },
+    "nome:piercing meia argola titânio segmento articulado - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Meia Argola Titânio Segmento Articulado - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 16.0,
+      "quantidade": 2,
+      "subtotal": 32.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-meia-argola-titanio-segmento-articulado/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077568"
+    },
+    "nome:piercing banana titânio borboleta zircônia - natural, 1.6x10cor:naturaltamanho:1.6x10": {
+      "nome": "Piercing Banana Titânio Borboleta Zircônia - Natural, 1.6x10Cor:NaturalTamanho:1.6x10",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x10"
+      },
+      "preco_unitario": 80.0,
+      "quantidade": 2,
+      "subtotal": 160.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-banana-titanio-borboleta-zirconia/?attribute_cor=Natural&attribute_tamanho=1.6x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077570"
+    },
+    "nome:piercing argola titânio zircônia cravejada pingente oval com pontas - natural, 8mmcor:naturaltamanho:8mm": {
+      "nome": "Piercing Argola Titânio Zircônia Cravejada Pingente Oval Com Pontas - Natural, 8mmCor:NaturalTamanho:8mm",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "8mm"
+      },
+      "preco_unitario": 54.0,
+      "quantidade": 1,
+      "subtotal": 54.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-titanio-zirconia-cravejada-pingente-oval-com-pontas/?attribute_cor=Natural&attribute_tamanho=8mm",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077572"
+    },
+    "nome:piercing banana titânio flor zircônia cravejada - natural, 1.6x10cor:naturaltamanho:1.6x10": {
+      "nome": "Piercing Banana Titânio Flor Zircônia Cravejada - Natural, 1.6x10Cor:NaturalTamanho:1.6x10",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x10"
+      },
+      "preco_unitario": 64.0,
+      "quantidade": 1,
+      "subtotal": 64.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-banana-titanio-flor-zirconia-cravejada/?attribute_cor=Natural&attribute_tamanho=1.6x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077578"
+    },
+    "nome:piercing banana titânio 2 pedras zircônia - natural/furta-cor, 1.6x10x4/6cor:natural/furta-cortamanho:1.6x10x4/6": {
+      "nome": "Piercing Banana Titânio 2 Pedras Zircônia - Natural/Furta-Cor, 1.6x10x4/6Cor:Natural/Furta-CorTamanho:1.6x10x4/6",
+      "sku": "",
+      "variacao": {
+        "cor": "natural/furta-cor",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x10x4/6"
+      },
+      "preco_unitario": 28.0,
+      "quantidade": 2,
+      "subtotal": 56.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-banana-titanio-2-pedras-zirconia/?attribute_cor=Natural%2FFurta-Cor&attribute_tamanho=1.6x10x4%2F6",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077581"
+    },
+    "nome:piercing barbell curvo titânio lapidada com zircônia cravada rosca interna - natural, 1.2x8x3cor:naturaltamanho:1.2x8x3": {
+      "nome": "Piercing Barbell Curvo Titânio Lapidada Com Zircônia Cravada Rosca Interna - Natural, 1.2x8x3Cor:NaturalTamanho:1.2x8x3",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x3"
+      },
+      "preco_unitario": 18.0,
+      "quantidade": 4,
+      "subtotal": 72.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-barbell-curvo-titanio-lapidada-com-zirconia-cravada-rosca-interna/?attribute_cor=Natural&attribute_tamanho=1.2x8x3",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077583"
+    },
+    "nome:piercing barbell curvo titânio lapidada com zircônia cravada rosca interna - dourado, 1.2x8x3cor:douradotamanho:1.2x8x3": {
+      "nome": "Piercing Barbell Curvo Titânio Lapidada Com Zircônia Cravada Rosca Interna - Dourado, 1.2x8x3Cor:DouradoTamanho:1.2x8x3",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x3"
+      },
+      "preco_unitario": 20.0,
+      "quantidade": 4,
+      "subtotal": 80.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-barbell-curvo-titanio-lapidada-com-zirconia-cravada-rosca-interna/?attribute_cor=Dourado&attribute_tamanho=1.2x8x3",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077585"
+    },
+    "nome:piercing labret titânio cruz zircônia cravejada - natural, 8mmcor:naturaltamanho:8mm": {
+      "nome": "Piercing Labret Titânio Cruz Zircônia Cravejada - Natural, 8mmCor:NaturalTamanho:8mm",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "8mm"
+      },
+      "preco_unitario": 60.0,
+      "quantidade": 1,
+      "subtotal": 60.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-cruz-zirconia-cravejada-2/?attribute_cor=Natural&attribute_tamanho=8mm",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077587"
+    },
+    "nome:piercing labret titânio losango com pingente zircônia - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Losango Com Pingente Zircônia - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 46.0,
+      "quantidade": 2,
+      "subtotal": 92.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-losango-com-pingente-zirconia/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077592"
+    },
+    "nome:piercing argola titânio segmento articulado lua - dourado, 1.2x10cor:douradotamanho:1.2x10": {
+      "nome": "Piercing Argola Titânio Segmento Articulado Lua - Dourado, 1.2x10Cor:DouradoTamanho:1.2x10",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10"
+      },
+      "preco_unitario": 26.0,
+      "quantidade": 1,
+      "subtotal": 26.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-titanio-segmento-articulado-lua/?attribute_cor=Dourado&attribute_tamanho=1.2x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077594"
+    },
+    "nome:piercing labret titânio raio rosca interna - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Raio Rosca Interna - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 14.0,
+      "quantidade": 3,
+      "subtotal": 42.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-raio-rosca-interna/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077598"
+    },
+    "nome:piercing labret titânio raio rosca interna - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Raio Rosca Interna - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 16.0,
+      "quantidade": 1,
+      "subtotal": 16.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-raio-rosca-interna/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077603"
+    },
+    "nome:piercing labret titânio trio zircônia - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Trio Zircônia - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 24.0,
+      "quantidade": 2,
+      "subtotal": 48.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-trio-zirconia/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077605"
+    },
+    "nome:piercing labret titânio borboleta zircônia cravejada - natural, 1.2x8x7cor:naturaltamanho:1.2x8x7": {
+      "nome": "Piercing Labret Titânio Borboleta Zircônia Cravejada - Natural, 1.2x8x7Cor:NaturalTamanho:1.2x8x7",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x7"
+      },
+      "preco_unitario": 50.0,
+      "quantidade": 1,
+      "subtotal": 50.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-mini-borboleta-zirconia-cravejada/?attribute_cor=Natural&attribute_tamanho=1.2x8x7",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077609"
+    },
+    "nome:piercing labret titânio ponto de luz zircônia colorida - natural/branco, 1.2x8x8cor:natural/brancotamanho:1.2x8x8": {
+      "nome": "Piercing Labret Titânio Ponto De Luz Zircônia Colorida - Natural/Branco, 1.2x8x8Cor:Natural/BrancoTamanho:1.2x8x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural/branco",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x8"
+      },
+      "preco_unitario": 36.0,
+      "quantidade": 4,
+      "subtotal": 144.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-ponto-de-luz-zirconia-colorida/?attribute_cor=Natural%2FBranco&attribute_tamanho=1.2x8x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077611"
+    },
+    "nome:piercing labret titânio lua zircônia - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Lua Zircônia - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 42.0,
+      "quantidade": 1,
+      "subtotal": 42.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-lua-zirconia-3/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077613"
+    },
+    "nome:piercing labret titânio estrela zircônia - natural, 1.2x8tamanho:naturalcor:1.2x8": {
+      "nome": "Piercing Labret Titânio Estrela Zircônia - Natural, 1.2x8Tamanho:NaturalCor:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "1.2x8",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "natural"
+      },
+      "preco_unitario": 36.0,
+      "quantidade": 1,
+      "subtotal": 36.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-estrela-zirconia-6/?attribute_tamanho=Natural&attribute_cor=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077615"
+    },
+    "nome:piercing labret titânio lua zircônia rosca interna - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Lua Zircônia Rosca Interna - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 20.0,
+      "quantidade": 1,
+      "subtotal": 20.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-lua-zirconia-rosca-interna/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077619"
+    },
+    "nome:piercing labret titânio galho zircônia - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Galho Zircônia - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 54.0,
+      "quantidade": 1,
+      "subtotal": 54.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-galho-zirconia/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077621"
+    },
+    "nome:piercing labret titânio cluster zircônia cravejada - natural, 8mmcor:naturaltamanho:8mm": {
+      "nome": "Piercing Labret Titânio Cluster Zircônia Cravejada - Natural, 8mmCor:NaturalTamanho:8mm",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "8mm"
+      },
+      "preco_unitario": 64.0,
+      "quantidade": 1,
+      "subtotal": 64.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-cluster-zirconia-cravejada-2/?attribute_cor=Natural&attribute_tamanho=8mm",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077624"
+    },
+    "nome:piercing argola segmento articulado titânio zircônia 2 fileiras - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Argola Segmento Articulado Titânio Zircônia 2 Fileiras - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 60.0,
+      "quantidade": 1,
+      "subtotal": 60.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmento-articulado-titanio-zirconia-2-fileiras/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077626"
+    },
+    "nome:piercing argola titânio segmento articulado transpassada zircônia - natural, 1.2x10cor:naturaltamanho:1.2x10": {
+      "nome": "Piercing Argola Titânio Segmento Articulado Transpassada Zircônia - Natural, 1.2x10Cor:NaturalTamanho:1.2x10",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10"
+      },
+      "preco_unitario": 52.0,
+      "quantidade": 1,
+      "subtotal": 52.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-titanio-segmento-articulado-transpassada-zirconia/?attribute_cor=Natural&attribute_tamanho=1.2x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077628"
+    },
+    "nome:piercing argola segmento articulado titânio zircôrnia - natural/branco, 0.8x8cor:natural/brancotamanho:0.8x8": {
+      "nome": "Piercing Argola Segmento Articulado Titânio Zircôrnia - Natural/Branco, 0.8x8Cor:Natural/BrancoTamanho:0.8x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural/branco",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "0.8x8"
+      },
+      "preco_unitario": 72.0,
+      "quantidade": 2,
+      "subtotal": 144.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmento-articulado-titanio-zircornia/?attribute_cor=Natural%2FBranco&attribute_tamanho=0.8x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077631"
+    },
+    "nome:piercing argola segmento articulado titânio zircôrnia - dourado/branco, 0.8x8cor:dourado/brancotamanho:0.8x8": {
+      "nome": "Piercing Argola Segmento Articulado Titânio Zircôrnia - Dourado/Branco, 0.8x8Cor:Dourado/BrancoTamanho:0.8x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado/branco",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "0.8x8"
+      },
+      "preco_unitario": 74.0,
+      "quantidade": 2,
+      "subtotal": 148.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmento-articulado-titanio-zircornia/?attribute_cor=Dourado%2FBranco&attribute_tamanho=0.8x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077633"
+    },
+    "nome:piercing argola segmento articulado titânio zircôrnia - dourado/branco, 1.0x8cor:dourado/brancotamanho:1.0x8": {
+      "nome": "Piercing Argola Segmento Articulado Titânio Zircôrnia - Dourado/Branco, 1.0x8Cor:Dourado/BrancoTamanho:1.0x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado/branco",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.0x8"
+      },
+      "preco_unitario": 42.0,
+      "quantidade": 2,
+      "subtotal": 84.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmento-articulado-titanio-zircornia/?attribute_cor=Dourado%2FBranco&attribute_tamanho=1.0x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077635"
+    },
+    "nome:piercing argola segmento articulado titânio zircôrnia - dourado/branco, 1.2x8cor:dourado/brancotamanho:1.2x8": {
+      "nome": "Piercing Argola Segmento Articulado Titânio Zircôrnia - Dourado/Branco, 1.2x8Cor:Dourado/BrancoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado/branco",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 42.0,
+      "quantidade": 2,
+      "subtotal": 84.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmento-articulado-titanio-zircornia/?attribute_cor=Dourado%2FBranco&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077637"
+    },
+    "nome:piercing argola segmento articulado titânio zircôrnia - natural/branco, 1.2x8cor:natural/brancotamanho:1.2x8": {
+      "nome": "Piercing Argola Segmento Articulado Titânio Zircôrnia - Natural/Branco, 1.2x8Cor:Natural/BrancoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural/branco",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 40.0,
+      "quantidade": 2,
+      "subtotal": 80.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmento-articulado-titanio-zircornia/?attribute_cor=Natural%2FBranco&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077639"
+    },
+    "nome:piercing argola segmentada titânio lisa - dourado, 0.8x8cor:douradotamanho:0.8x8": {
+      "nome": "Piercing Argola Segmentada Titânio Lisa - Dourado, 0.8x8Cor:DouradoTamanho:0.8x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "0.8x8"
+      },
+      "preco_unitario": 17.0,
+      "quantidade": 2,
+      "subtotal": 34.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmentada-titanio/?attribute_cor=Dourado&attribute_tamanho=0.8x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077641"
+    },
+    "nome:piercing coração titânio segmento articulado zircônia cravejadacor:naturaltamanho:1.0x10lado:esquerdo": {
+      "nome": "Piercing Coração Titânio Segmento Articulado Zircônia CravejadaCor:NaturalTamanho:1.0x10Lado:Esquerdo",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.0x10"
+      },
+      "preco_unitario": 42.0,
+      "quantidade": 1,
+      "subtotal": 42.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-coracao-titanio-segmento-articulado-zirconia-cravejada-2/?attribute_cor=Natural&attribute_tamanho=1.0x10&attribute_lado=Esquerdo",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077795"
+    },
+    "nome:piercing coração titânio segmento articulado zircônia cravejadacor:naturaltamanho:1.0x10lado:direito": {
+      "nome": "Piercing Coração Titânio Segmento Articulado Zircônia CravejadaCor:NaturalTamanho:1.0x10Lado:Direito",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.0x10"
+      },
+      "preco_unitario": 42.0,
+      "quantidade": 1,
+      "subtotal": 42.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-coracao-titanio-segmento-articulado-zirconia-cravejada-2/?attribute_cor=Natural&attribute_tamanho=1.0x10&attribute_lado=Direito",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077806"
+    },
+    "nome:piercing argola gota titânio segmento articulado zircônia cravejada - natural, 1.2x10cor:naturaltamanho:1.2x10": {
+      "nome": "Piercing Argola Gota Titânio Segmento Articulado Zircônia Cravejada - Natural, 1.2x10Cor:NaturalTamanho:1.2x10",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10"
+      },
+      "preco_unitario": 44.0,
+      "quantidade": 1,
+      "subtotal": 44.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-gota-titanio-segmento-articulado-zirconia-cravejada/?attribute_cor=Natural&attribute_tamanho=1.2x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077814"
+    },
+    "nome:piercing meia argola titânio segmento articulado zircônia colorida - natural/colorido, 1.2x8cor:natural/coloridotamanho:1.2x8": {
+      "nome": "Piercing Meia Argola Titânio Segmento Articulado Zircônia Colorida - Natural/Colorido, 1.2x8Cor:Natural/ColoridoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural/colorido",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 36.0,
+      "quantidade": 1,
+      "subtotal": 36.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-meia-argola-titanio-segmento-articulado-zirconia-colorida/?attribute_cor=Natural%2FColorido&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077823"
+    },
+    "nome:piercing barbell titânio rosca interna - natural, 1.6x16x5cor:naturaltamanho:1.6x16x5": {
+      "nome": "Piercing Barbell Titânio Rosca Interna - Natural, 1.6x16x5Cor:NaturalTamanho:1.6x16x5",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x16x5"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 4,
+      "subtotal": 48.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-barbell-titanio-rosca-interna/?attribute_cor=Natural&attribute_tamanho=1.6x16x5",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077831"
+    },
+    "nome:piercing barbell curvo titânio lapidada com zircônia cravada rosca interna - natural, 1.2x10x3cor:naturaltamanho:1.2x10x3": {
+      "nome": "Piercing Barbell Curvo Titânio Lapidada Com Zircônia Cravada Rosca Interna - Natural, 1.2x10x3Cor:NaturalTamanho:1.2x10x3",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10x3"
+      },
+      "preco_unitario": 18.0,
+      "quantidade": 4,
+      "subtotal": 72.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-barbell-curvo-titanio-lapidada-com-zirconia-cravada-rosca-interna/?attribute_cor=Natural&attribute_tamanho=1.2x10x3",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077834"
+    },
+    "nome:piercing barbell curvo titânio lapidada com zircônia cravada rosca interna - dourado, 1.2x10x3cor:douradotamanho:1.2x10x3": {
+      "nome": "Piercing Barbell Curvo Titânio Lapidada Com Zircônia Cravada Rosca Interna - Dourado, 1.2x10x3Cor:DouradoTamanho:1.2x10x3",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10x3"
+      },
+      "preco_unitario": 20.0,
+      "quantidade": 4,
+      "subtotal": 80.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-barbell-curvo-titanio-lapidada-com-zirconia-cravada-rosca-interna/?attribute_cor=Dourado&attribute_tamanho=1.2x10x3",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077836"
+    },
+    "nome:piercing microdermal titânio swarovski - natural, 3mmcor:naturaltamanho:3mm": {
+      "nome": "Piercing Microdermal Titânio Swarovski - Natural, 3mmCor:NaturalTamanho:3mm",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "3mm"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 3,
+      "subtotal": 36.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-microdermal-titanio-swarovski/?attribute_cor=Natural&attribute_tamanho=3mm",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077844"
+    },
+    "nome:piercing labret titânio libélula - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Libélula - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 54.0,
+      "quantidade": 1,
+      "subtotal": 54.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-libelula/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077846"
+    },
+    "nome:piercing labret titânio ponto de luz zircônia com ponta - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Ponto De Luz Zircônia Com Ponta - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 8.0,
+      "quantidade": 3,
+      "subtotal": 24.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077848"
+    },
+    "nome:piercing labret titânio rosca interna ponto de luz zircônia - natural, 1.2x6x3cor:naturaltamanho:1.2x6x3": {
+      "nome": "Piercing Labret Titânio Rosca Interna Ponto De Luz Zircônia - Natural, 1.2x6x3Cor:NaturalTamanho:1.2x6x3",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x6x3"
+      },
+      "preco_unitario": 10.0,
+      "quantidade": 4,
+      "subtotal": 40.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077857"
+    },
+    "nome:piercing labret titânio rosca interna raio zircônia cravejada - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Rosca Interna Raio Zircônia Cravejada - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 56.0,
+      "quantidade": 1,
+      "subtotal": 56.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-rosca-interna-raio-zirconia-cravejada/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077859"
+    },
+    "nome:piercing argola segmentada titânio - dourado, 0.8x8cor:douradotamanho:0.8x8": {
+      "nome": "Piercing Argola Segmentada Titânio - Dourado, 0.8x8Cor:DouradoTamanho:0.8x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "0.8x8"
+      },
+      "preco_unitario": 17.0,
+      "quantidade": 4,
+      "subtotal": 68.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmentada-titanio/?attribute_cor=Dourado&attribute_tamanho=0.8x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077861"
+    },
+    "nome:piercing argola segmentada titânio - dourado, 0.8x6cor:douradotamanho:0.8x6": {
+      "nome": "Piercing Argola Segmentada Titânio - Dourado, 0.8x6Cor:DouradoTamanho:0.8x6",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "0.8x6"
+      },
+      "preco_unitario": 18.0,
+      "quantidade": 2,
+      "subtotal": 36.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmentada-titanio/?attribute_cor=Dourado&attribute_tamanho=0.8x6",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077863"
+    },
+    "nome:piercing argola segmentada titânio - dourado, 1.2x10cor:douradotamanho:1.2x10": {
+      "nome": "Piercing Argola Segmentada Titânio - Dourado, 1.2x10Cor:DouradoTamanho:1.2x10",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10"
+      },
+      "preco_unitario": 13.0,
+      "quantidade": 2,
+      "subtotal": 26.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmentada-titanio/?attribute_cor=Dourado&attribute_tamanho=1.2x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077865"
+    },
+    "nome:piercing argola segmentada titânio - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Argola Segmentada Titânio - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 13.0,
+      "quantidade": 2,
+      "subtotal": 26.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-segmentada-titanio/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077870"
+    },
+    "nome:piercing barbell bioflex - natural, 1.6x16x4/4cor:naturaltamanho:1.6x16x4/4": {
+      "nome": "Piercing Barbell Bioflex - Natural, 1.6x16x4/4Cor:NaturalTamanho:1.6x16x4/4",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x16x4/4"
+      },
+      "preco_unitario": 2.0,
+      "quantidade": 4,
+      "subtotal": 8.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-barbell-bioflex/?attribute_cor=Natural&attribute_tamanho=1.6x16x4%2F4",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077888"
+    },
+    "nome:piercing barbell bioflex - natural, 1.6x38x4/4cor:naturaltamanho:1.6x38x4/4": {
+      "nome": "Piercing Barbell Bioflex - Natural, 1.6x38x4/4Cor:NaturalTamanho:1.6x38x4/4",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x38x4/4"
+      },
+      "preco_unitario": 2.0,
+      "quantidade": 2,
+      "subtotal": 4.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-barbell-bioflex/?attribute_cor=Natural&attribute_tamanho=1.6x38x4%2F4",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077896"
+    },
+    "nome:piercing banana bioflex - natural, 1.6x10x5/8cor:naturaltamanho:1.6x10x5/8": {
+      "nome": "Piercing Banana Bioflex - Natural, 1.6x10x5/8Cor:NaturalTamanho:1.6x10x5/8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x10x5/8"
+      },
+      "preco_unitario": 2.0,
+      "quantidade": 2,
+      "subtotal": 4.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-banana-bioflex/?attribute_cor=Natural&attribute_tamanho=1.6x10x5%2F8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077898"
+    },
+    "nome:piercing coração liso titânio segmento articulado - dourado, 1.0x10cor:douradotamanho:1.0x10": {
+      "nome": "Piercing Coração Liso Titânio Segmento Articulado - Dourado, 1.0x10Cor:DouradoTamanho:1.0x10",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.0x10"
+      },
+      "preco_unitario": 20.0,
+      "quantidade": 1,
+      "subtotal": 20.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-coracao-liso-titanio-segmento-articulado/?attribute_cor=Dourado&attribute_tamanho=1.0x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077905"
+    },
+    "nome:piercing coração liso titânio segmento articulado - natural, 1.0x8cor:naturaltamanho:1.0x8": {
+      "nome": "Piercing Coração Liso Titânio Segmento Articulado - Natural, 1.0x8Cor:NaturalTamanho:1.0x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.0x8"
+      },
+      "preco_unitario": 18.0,
+      "quantidade": 1,
+      "subtotal": 18.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-coracao-liso-titanio-segmento-articulado/?attribute_cor=Natural&attribute_tamanho=1.0x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077910"
+    },
+    "nome:piercing coração liso titânio segmento articulado - natural, 1.0x10cor:naturaltamanho:1.0x10": {
+      "nome": "Piercing Coração Liso Titânio Segmento Articulado - Natural, 1.0x10Cor:NaturalTamanho:1.0x10",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.0x10"
+      },
+      "preco_unitario": 18.0,
+      "quantidade": 2,
+      "subtotal": 36.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-coracao-liso-titanio-segmento-articulado/?attribute_cor=Natural&attribute_tamanho=1.0x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077913"
+    },
+    "nome:piercing labret titânio sol com zircônia - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Sol Com Zircônia - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 42.0,
+      "quantidade": 1,
+      "subtotal": 42.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-sol-com-zirconia/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077920"
+    },
+    "nome:piercing labret titânio rosca interna flor 4 pedras zircônia cravejada - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Rosca Interna Flor 4 Pedras Zircônia Cravejada - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 28.0,
+      "quantidade": 2,
+      "subtotal": 56.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077925"
+    },
+    "nome:piercing labret titânio cluster corrente 5 zircônias - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Cluster Corrente 5 Zircônias - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 52.0,
+      "quantidade": 2,
+      "subtotal": 104.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-cluster-corrente-5-zirconias/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077927"
+    },
+    "nome:taper piercing aço cirúrgico - rosca 1,2, açotamanho:rosca 1,2cor:aço": {
+      "nome": "Taper Piercing Aço Cirúrgico - rosca 1,2, Açotamanho:rosca 1,2cor:Aço",
+      "sku": "",
+      "variacao": {
+        "cor": "aço",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "rosca 1,2"
+      },
+      "preco_unitario": 2.0,
+      "quantidade": 14,
+      "subtotal": 28.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/taper-piercing-aco-cirurgico/?attribute_tamanho=rosca+1%2C2&attribute_cor=A%C3%A7o",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077939"
+    },
+    "nome:piercing barbell titânio rosca interna - natural, 1.6x19x5cor:naturaltamanho:1.6x19x5": {
+      "nome": "Piercing Barbell Titânio Rosca Interna - Natural, 1.6x19x5Cor:NaturalTamanho:1.6x19x5",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x19x5"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 24,
+      "subtotal": 288.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-barbell-titanio-rosca-interna/?attribute_cor=Natural&attribute_tamanho=1.6x19x5",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077941"
+    },
+    "nome:piercing barbell titânio rosca interna - natural, 1.6x22x5cor:naturaltamanho:1.6x22x5": {
+      "nome": "Piercing Barbell Titânio Rosca Interna - Natural, 1.6x22x5Cor:NaturalTamanho:1.6x22x5",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x22x5"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 8,
+      "subtotal": 96.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-barbell-titanio-rosca-interna/?attribute_cor=Natural&attribute_tamanho=1.6x22x5",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077943"
+    },
+    "nome:piercing topo titânio para microdermal swarovski - natural, 4mmcor:naturaltamanho:4mm": {
+      "nome": "Piercing Topo Titânio Para Microdermal Swarovski - Natural, 4mmCor:NaturalTamanho:4mm",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "4mm"
+      },
+      "preco_unitario": 8.0,
+      "quantidade": 10,
+      "subtotal": 80.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-topo-titanio-para-microdermal-zirconia/?attribute_cor=Natural&attribute_tamanho=4mm",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077947"
+    },
+    "nome:piercing labret push pin titânio zircônia - dourado, 1.0x8x2.5cor:douradotamanho:1.0x8x2.5": {
+      "nome": "Piercing Labret Push Pin Titânio Zircônia - Dourado, 1.0x8x2.5Cor:DouradoTamanho:1.0x8x2.5",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.0x8x2.5"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 3,
+      "subtotal": 36.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-push-pin-titanio-zirconia/?attribute_cor=Dourado&attribute_tamanho=1.0x8x2.5",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077949"
+    },
+    "nome:piercing labret push pin titânio zircônia - natural, 1.0x8x2.5cor:naturaltamanho:1.0x8x2.5": {
+      "nome": "Piercing Labret Push Pin Titânio Zircônia - Natural, 1.0x8x2.5Cor:NaturalTamanho:1.0x8x2.5",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.0x8x2.5"
+      },
+      "preco_unitario": 10.0,
+      "quantidade": 3,
+      "subtotal": 30.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077951"
+    },
+    "nome:piercing microdermal titânio swarovski - natural, 5mmcor:naturaltamanho:5mm": {
+      "nome": "Piercing Microdermal Titânio Swarovski - Natural, 5mmCor:NaturalTamanho:5mm",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "5mm"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 5,
+      "subtotal": 60.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-microdermal-titanio-swarovski/?attribute_cor=Natural&attribute_tamanho=5mm",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077953"
+    },
+    "nome:piercing surface titânio zircônia - natural, 2x10x4cor:naturaltamanho:2x10x4": {
+      "nome": "Piercing Surface Titânio Zircônia - Natural, 2x10x4Cor:NaturalTamanho:2x10x4",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "2x10x4"
+      },
+      "preco_unitario": 32.0,
+      "quantidade": 2,
+      "subtotal": 64.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-surface-titanio-zirconia/?attribute_cor=Natural&attribute_tamanho=2x10x4",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077955"
+    },
+    "nome:piercing labret titânio flor zircônias - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Flor Zircônias - Dourado, 1.2X8Cor:DouradoTamanho:1.2X8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 26.0,
+      "quantidade": 1,
+      "subtotal": 26.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077957"
+    },
+    "nome:piercing labret titânio flor zircônias - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Flor Zircônias - Natural, 1.2X8Cor:NaturalTamanho:1.2X8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 24.0,
+      "quantidade": 1,
+      "subtotal": 24.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077959"
+    },
+    "nome:piercing labret titânio rosca interna 5 pedras zircônia cluster - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Rosca Interna 5 Pedras Zircônia Cluster - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 30.0,
+      "quantidade": 2,
+      "subtotal": 60.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077961"
+    },
+    "nome:piercing topo titânio para microdermal swarovski - natural, 3mmcor:naturaltamanho:3mm": {
+      "nome": "Piercing Topo Titânio Para Microdermal Swarovski - Natural, 3mmCor:NaturalTamanho:3mm",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "3mm"
+      },
+      "preco_unitario": 8.0,
+      "quantidade": 3,
+      "subtotal": 24.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-topo-titanio-para-microdermal-zirconia/?attribute_cor=Natural&attribute_tamanho=3mm",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077994"
+    },
+    "nome:piercing labret titânio pingente oval zircônia - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Pingente Oval Zircônia - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 20.0,
+      "quantidade": 3,
+      "subtotal": 60.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-pingente-oval-zirconia/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.077997"
+    },
+    "nome:piercing labret titânio cruz rosca interna - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Cruz Rosca Interna - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 10.0,
+      "quantidade": 1,
+      "subtotal": 10.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-cruz-rosca-interna/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078001"
+    },
+    "nome:piercing labret titânio cruz rosca interna - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Cruz Rosca Interna - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 2,
+      "subtotal": 24.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-cruz-rosca-interna/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078003"
+    },
+    "nome:piercing labret titânio rosca interna flor 4 pedras zircônia cravejada - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Rosca Interna Flor 4 Pedras Zircônia Cravejada - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 30.0,
+      "quantidade": 1,
+      "subtotal": 30.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078005"
+    },
+    "nome:piercing labret titânio pérola - natural, 1.2x8x3cor:naturaltamanho:1.2x8x3": {
+      "nome": "Piercing Labret Titânio Pérola - Natural, 1.2x8x3Cor:NaturalTamanho:1.2x8x3",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x3"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 2,
+      "subtotal": 24.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-perola/?attribute_cor=Natural&attribute_tamanho=1.2x8x3",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078025"
+    },
+    "nome:piercing labret titânio pérola - dourado, 1.2x8x3cor:douradotamanho:1.2x8x3": {
+      "nome": "Piercing Labret Titânio Pérola - Dourado, 1.2x8x3Cor:DouradoTamanho:1.2x8x3",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x3"
+      },
+      "preco_unitario": 14.0,
+      "quantidade": 2,
+      "subtotal": 28.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-perola/?attribute_cor=Dourado&attribute_tamanho=1.2x8x3",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078027"
+    },
+    "nome:haste para labret titânio - natural, 8mmcor:naturaltamanho:8mm": {
+      "nome": "Haste Para Labret Titânio - Natural, 8mmCor:NaturalTamanho:8mm",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "8mm"
+      },
+      "preco_unitario": 2.4,
+      "quantidade": 15,
+      "subtotal": 36.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078030"
+    },
+    "nome:piercing labret titâno rosca interna - natural, 1.2x8x4cor:naturaltamanho:1.2x8x4": {
+      "nome": "Piercing Labret Titâno Rosca Interna - Natural, 1.2x8x4Cor:NaturalTamanho:1.2x8x4",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x4"
+      },
+      "preco_unitario": 6.0,
+      "quantidade": 4,
+      "subtotal": 24.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078037"
+    },
+    "nome:piercing labret titâno rosca interna - dourado, 1.2x10x3cor:douradotamanho:1.2x10x3": {
+      "nome": "Piercing Labret Titâno Rosca Interna - Dourado, 1.2x10x3Cor:DouradoTamanho:1.2x10x3",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x10x3"
+      },
+      "preco_unitario": 8.0,
+      "quantidade": 5,
+      "subtotal": 40.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titano-rosca-interna/?attribute_cor=Dourado&attribute_tamanho=1.2x10x3",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078039"
+    },
+    "nome:piercing labret titâno rosca interna - dourado, 1.2x8x2.5cor:douradotamanho:1.2x8x2.5": {
+      "nome": "Piercing Labret Titâno Rosca Interna - Dourado, 1.2x8x2.5Cor:DouradoTamanho:1.2x8x2.5",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x2.5"
+      },
+      "preco_unitario": 8.0,
+      "quantidade": 2,
+      "subtotal": 16.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titano-rosca-interna/?attribute_cor=Dourado&attribute_tamanho=1.2x8x2.5",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078041"
+    },
+    "nome:piercing barbell curvo titânio lapidada com zircônia cravada rosca interna - dourado, 1.2x12x3cor:douradotamanho:1.2x12x3": {
+      "nome": "Piercing Barbell Curvo Titânio Lapidada Com Zircônia Cravada Rosca Interna - Dourado, 1.2x12x3Cor:DouradoTamanho:1.2x12x3",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x12x3"
+      },
+      "preco_unitario": 20.0,
+      "quantidade": 1,
+      "subtotal": 20.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-barbell-curvo-titanio-lapidada-com-zirconia-cravada-rosca-interna/?attribute_cor=Dourado&attribute_tamanho=1.2x12x3",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078047"
+    },
+    "nome:piercing labret titânio zircônia redonda - natural, 1.2x8x2cor:naturaltamanho:1.2x8x2": {
+      "nome": "Piercing Labret Titânio Zircônia Redonda - Natural, 1.2x8x2Cor:NaturalTamanho:1.2x8x2",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x2"
+      },
+      "preco_unitario": 10.0,
+      "quantidade": 2,
+      "subtotal": 20.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-zirconia-redonda/?attribute_cor=Natural&attribute_tamanho=1.2x8x2",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078049"
+    },
+    "nome:base para piercing microdermal titânio - natural, 2mmcor:naturaltamanho:2mm": {
+      "nome": "Base Para Piercing Microdermal Titânio - Natural, 2mmCor:NaturalTamanho:2mm",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "2mm"
+      },
+      "preco_unitario": 6.0,
+      "quantidade": 9,
+      "subtotal": 54.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078067"
+    },
+    "nome:taper piercing aço cirúrgico - rosca 0,9, açotamanho:rosca 0,9cor:aço": {
+      "nome": "Taper Piercing Aço Cirúrgico - rosca 0,9, Açotamanho:rosca 0,9cor:Aço",
+      "sku": "",
+      "variacao": {
+        "cor": "aço",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "rosca 0,9"
+      },
+      "preco_unitario": 2.0,
+      "quantidade": 10,
+      "subtotal": 20.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/taper-piercing-aco-cirurgico/?attribute_tamanho=rosca+0%2C9&attribute_cor=A%C3%A7o",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078076"
+    },
+    "nome:piercing microdermal titânio swarovski - natural, 4mmcor:naturaltamanho:4mm": {
+      "nome": "Piercing Microdermal Titânio Swarovski - Natural, 4mmCor:NaturalTamanho:4mm",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "4mm"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 5,
+      "subtotal": 60.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-microdermal-titanio-swarovski/?attribute_cor=Natural&attribute_tamanho=4mm",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078080"
+    },
+    "nome:piercing labret push pin titânio zircônia - natural, 0.8x8x2cor:naturaltamanho:0.8x8x2": {
+      "nome": "Piercing Labret Push Pin Titânio Zircônia - Natural, 0.8x8x2Cor:NaturalTamanho:0.8x8x2",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "0.8x8x2"
+      },
+      "preco_unitario": 10.0,
+      "quantidade": 10,
+      "subtotal": 100.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-push-pin-titanio-zirconia/?attribute_cor=Natural&attribute_tamanho=0.8x8x2",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078083"
+    },
+    "nome:piercing labret titânio lua rosca interna - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Lua Rosca Interna - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 14.0,
+      "quantidade": 2,
+      "subtotal": 28.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-lua-rosca-interna/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078087"
+    },
+    "nome:piercing labret titânio pingente oval zircônia - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Pingente Oval Zircônia - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 18.0,
+      "quantidade": 1,
+      "subtotal": 18.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-pingente-oval-zirconia/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078112"
+    },
+    "nome:piercing labret titânio zircônia redonda - natural, 1.2x6x2cor:naturaltamanho:1.2x6x2": {
+      "nome": "Piercing Labret Titânio Zircônia Redonda - Natural, 1.2x6x2Cor:NaturalTamanho:1.2x6x2",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x6x2"
+      },
+      "preco_unitario": 10.0,
+      "quantidade": 2,
+      "subtotal": 20.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-zirconia-redonda/?attribute_cor=Natural&attribute_tamanho=1.2x6x2",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078116"
+    },
+    "nome:piercing microdermal titânio opala - natural/azul, 5mmcor:natural/azultamanho:5mm": {
+      "nome": "Piercing Microdermal Titânio Opala - Natural/Azul, 5mmCor:Natural/AzulTamanho:5mm",
+      "sku": "",
+      "variacao": {
+        "cor": "natural/azul",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "5mm"
+      },
+      "preco_unitario": 18.0,
+      "quantidade": 1,
+      "subtotal": 18.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-microdermal-titanio-opala/?attribute_cor=Natural%2FAzul&attribute_tamanho=5mm",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078120"
+    },
+    "nome:piercing barbell titânio rosca interna zircônia cravada - natural, 14mmcor:naturaltamanho:14mm": {
+      "nome": "Piercing Barbell Titânio Rosca Interna Zircônia Cravada - Natural, 14mmCor:NaturalTamanho:14mm",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "14mm"
+      },
+      "preco_unitario": 24.0,
+      "quantidade": 2,
+      "subtotal": 48.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078122"
+    },
+    "nome:piercing banana titânio com pingente zircônia - natural, 1.6x10cor:naturaltamanho:1.6x10": {
+      "nome": "Piercing Banana Titânio Com Pingente Zircônia - Natural, 1.6x10Cor:NaturalTamanho:1.6x10",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x10"
+      },
+      "preco_unitario": 34.0,
+      "quantidade": 1,
+      "subtotal": 34.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-banana-titanio-com-pingente-zirconia/?attribute_cor=Natural&attribute_tamanho=1.6x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078129"
+    },
+    "nome:piercing argola para umbigo titânio lisa - natural, 1.6x12cor:naturaltamanho:1.6x12": {
+      "nome": "Piercing Argola Para Umbigo Titânio Lisa - Natural, 1.6x12Cor:NaturalTamanho:1.6x12",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x12"
+      },
+      "preco_unitario": 16.0,
+      "quantidade": 1,
+      "subtotal": 16.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-para-umbigo-titanio-lisa/?attribute_cor=Natural&attribute_tamanho=1.6x12",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078134"
+    },
+    "nome:piercing barbell titânio push pin perola - dourado, 1.6x14cor:douradotamanho:1.6x14": {
+      "nome": "Piercing Barbell Titânio Push Pin Perola - Dourado, 1.6x14Cor:DouradoTamanho:1.6x14",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x14"
+      },
+      "preco_unitario": 22.0,
+      "quantidade": 2,
+      "subtotal": 44.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078139"
+    },
+    "nome:piercing labret titânio zircônia redonda - natural, 1.2x8x4cor:naturaltamanho:1.2x8x4": {
+      "nome": "Piercing Labret Titânio Zircônia Redonda - Natural, 1.2x8x4Cor:NaturalTamanho:1.2x8x4",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x4"
+      },
+      "preco_unitario": 10.0,
+      "quantidade": 3,
+      "subtotal": 30.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-zirconia-redonda/?attribute_cor=Natural&attribute_tamanho=1.2x8x4",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078143"
+    },
+    "nome:piercing labret titânio zircônia redonda - dourado, 1.2x8x4cor:douradotamanho:1.2x8x4": {
+      "nome": "Piercing Labret Titânio Zircônia Redonda - Dourado, 1.2x8x4Cor:DouradoTamanho:1.2x8x4",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x4"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 3,
+      "subtotal": 36.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-zirconia-redonda/?attribute_cor=Dourado&attribute_tamanho=1.2x8x4",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078145"
+    },
+    "nome:piercing labret titânio flor 3 zircônia cravejada - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Flor 3 Zircônia Cravejada - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 28.0,
+      "quantidade": 1,
+      "subtotal": 28.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-flor-3-zirconia-cravejada/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078150"
+    },
+    "nome:piercing barbell titânio rosca interna - natural, 1.2x16x4cor:naturaltamanho:1.2x16x4": {
+      "nome": "Piercing Barbell Titânio Rosca Interna - Natural, 1.2x16x4Cor:NaturalTamanho:1.2x16x4",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x16x4"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 2,
+      "subtotal": 24.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-barbell-titanio-rosca-interna/?attribute_cor=Natural&attribute_tamanho=1.2x16x4",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078156"
+    },
+    "nome:piercing labret push pin titânio zircônia - natural, 0.8x8x1.5cor:naturaltamanho:0.8x8x1.5": {
+      "nome": "Piercing Labret Push Pin Titânio Zircônia - Natural, 0.8x8x1.5Cor:NaturalTamanho:0.8x8x1.5",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "0.8x8x1.5"
+      },
+      "preco_unitario": 10.0,
+      "quantidade": 2,
+      "subtotal": 20.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-push-pin-titanio-zirconia/?attribute_cor=Natural&attribute_tamanho=0.8x8x1.5",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078161"
+    },
+    "nome:piercing labret push pin titânio zircônia - dourado, 0.8x8x1.5cor:douradotamanho:0.8x8x1.5": {
+      "nome": "Piercing Labret Push Pin Titânio Zircônia - Dourado, 0.8x8x1.5Cor:DouradoTamanho:0.8x8x1.5",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "0.8x8x1.5"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 2,
+      "subtotal": 24.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-push-pin-titanio-zirconia/?attribute_cor=Dourado&attribute_tamanho=0.8x8x1.5",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078163"
+    },
+    "nome:piercing barbell titânio  com corrente - natural, 1.6x14x5cor:naturaltamanho:1.6x14x5": {
+      "nome": "Piercing Barbell Titânio  Com Corrente - Natural, 1.6x14x5Cor:NaturalTamanho:1.6x14x5",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x14x5"
+      },
+      "preco_unitario": 28.0,
+      "quantidade": 2,
+      "subtotal": 56.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-barbell-titanio-zirconia-com-corrente/?attribute_cor=Natural&attribute_tamanho=1.6x14x5",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078171"
+    },
+    "nome:piercing labret titânio pedra zircôniacor:naturaltamanho:1.2x8modelo:coração": {
+      "nome": "Piercing Labret Titânio Pedra ZircôniaCor:NaturalTamanho:1.2x8Modelo:Coração",
+      "sku": "",
+      "variacao": {
+        "cor": "coração",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 36.0,
+      "quantidade": 1,
+      "subtotal": 36.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-pedra-zirconia/?attribute_cor=Natural&attribute_tamanho=1.2x8&attribute_modelo=Cora%C3%A7%C3%A3o",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078173"
+    },
+    "nome:piercing banana titânio indiano zircônia - natural, 1.6x10cor:naturaltamanho:1.6x10": {
+      "nome": "Piercing Banana Titânio Indiano Zircônia - Natural, 1.6x10Cor:NaturalTamanho:1.6x10",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x10"
+      },
+      "preco_unitario": 44.0,
+      "quantidade": 1,
+      "subtotal": 44.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-banana-titanio-indiano-zirconia-3/?attribute_cor=Natural&attribute_tamanho=1.6x10",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078179"
+    },
+    "nome:piercing argola titânio detalhes cobra - natural, 1.2x8cor:naturaltamanho:1.2x8": {
+      "nome": "Piercing Argola Titânio Detalhes Cobra - Natural, 1.2x8Cor:NaturalTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 60.0,
+      "quantidade": 1,
+      "subtotal": 60.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-argola-titanio-detalhes-cobra/?attribute_cor=Natural&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078183"
+    },
+    "nome:piercing banana floating titânio zircônia - natural, 1.6x10x5/6cor:naturaltamanho:1.6x10x5/6": {
+      "nome": "Piercing Banana Floating Titânio Zircônia - Natural, 1.6x10x5/6Cor:NaturalTamanho:1.6x10x5/6",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.6x10x5/6"
+      },
+      "preco_unitario": 24.0,
+      "quantidade": 1,
+      "subtotal": 24.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078186"
+    },
+    "nome:pingente para piercing titânio cobra - naturalcor:natural": {
+      "nome": "Pingente Para Piercing Titânio Cobra - NaturalCor:Natural",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": ""
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 1,
+      "subtotal": 12.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/pingente-para-piercing-titanio-cobra/?attribute_cor=Natural",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078188"
+    },
+    "nome:piercing labret titânio rosca interna ponto de luz zircônia - dourado, 1.2x6x2cor:douradotamanho:1.2x6x2": {
+      "nome": "Piercing Labret Titânio Rosca Interna Ponto De Luz Zircônia - Dourado, 1.2x6x2Cor:DouradoTamanho:1.2x6x2",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x6x2"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 2,
+      "subtotal": 24.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-rosca-interna-ponto-de-luz-zirconia/?attribute_cor=Dourado&attribute_tamanho=1.2x6x2",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078192"
+    },
+    "nome:piercing labret titânio zircônia redonda - natural, 1.2x6x3cor:naturaltamanho:1.2x6x3": {
+      "nome": "Piercing Labret Titânio Zircônia Redonda - Natural, 1.2x6x3Cor:NaturalTamanho:1.2x6x3",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x6x3"
+      },
+      "preco_unitario": 10.0,
+      "quantidade": 5,
+      "subtotal": 50.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078194"
+    },
+    "nome:piercing labret titânio zircônia redonda - dourado, 1.2x8x2cor:douradotamanho:1.2x8x2": {
+      "nome": "Piercing Labret Titânio Zircônia Redonda - Dourado, 1.2x8x2Cor:DouradoTamanho:1.2x8x2",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8x2"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 2,
+      "subtotal": 24.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-zirconia-redonda/?attribute_cor=Dourado&attribute_tamanho=1.2x8x2",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078195"
+    },
+    "nome:piercing labret titânio lua rosca interna - dourado, 1.2x8cor:douradotamanho:1.2x8": {
+      "nome": "Piercing Labret Titânio Lua Rosca Interna - Dourado, 1.2x8Cor:DouradoTamanho:1.2x8",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "1.2x8"
+      },
+      "preco_unitario": 16.0,
+      "quantidade": 1,
+      "subtotal": 16.0,
+      "descricao": "",
+      "url": "https://www.infinitypiercing.com.br/produto/piercing-labret-titanio-lua-rosca-interna/?attribute_cor=Dourado&attribute_tamanho=1.2x8",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078197"
+    },
+    "nome:piercing labret push pin titânio zircônia - dourado, 0.8x8x2.5cor:douradotamanho:0.8x8x2.5": {
+      "nome": "Piercing Labret Push Pin Titânio Zircônia - Dourado, 0.8x8x2.5Cor:DouradoTamanho:0.8x8x2.5",
+      "sku": "",
+      "variacao": {
+        "cor": "dourado",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "0.8x8x2.5"
+      },
+      "preco_unitario": 12.0,
+      "quantidade": 2,
+      "subtotal": 24.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078199"
+    },
+    "nome:piercing labret push pin titânio zircônia - natural, 0.8x8x2.5cor:naturaltamanho:0.8x8x2.5": {
+      "nome": "Piercing Labret Push Pin Titânio Zircônia - Natural, 0.8x8x2.5Cor:NaturalTamanho:0.8x8x2.5",
+      "sku": "",
+      "variacao": {
+        "cor": "natural",
+        "pedra": "",
+        "diametro": "",
+        "espessura": "",
+        "tamanho": "0.8x8x2.5"
+      },
+      "preco_unitario": 10.0,
+      "quantidade": 2,
+      "subtotal": 20.0,
+      "descricao": "",
+      "url": "",
+      "imagens": [],
+      "site": "Infinity Piercing",
+      "added_at": "2026-01-12T00:18:09.078201"
+    }
+  },
+  "last_updated": "2026-01-12T00:18:09.078203"
+}

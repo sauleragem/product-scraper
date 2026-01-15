@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyPiercing Product Scraper</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="icon" type="image/png" href="/static/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="glass-container">
+        <header>
+            <div class="header-nav">
+                <h1>Product Scraper</h1>
+                <a href="/history" class="history-link">📋 Histórico</a>
+            </div>
+            <p>Extração automática de dados Multi-Site</p>
+        </header>
+
+        <main id="main-content">
+            <form id="scrape-form">
+                <div class="form-group full-width">
+                    <label for="site">Selecione o Site</label>
+                    <select id="site" name="site" class="glass-input">
+                        {% for key, config in sites.items() %}
+                        <option value="{{ key }}" {% if key==default_site %}selected{% endif %}>{{ config.name }}
+                        </option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="username">Usuário / Email</label>
+                    <input type="text" id="username" name="username" placeholder="seu@email.com" class="glass-input"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Senha</label>
+                    <input type="password" id="password" name="password" placeholder="••••••••" class="glass-input"
+                        required>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="product_data">Lista de Produtos (Tabela, SKUs ou URLs)</label>
+                    <textarea id="product_data" name="product_data" class="glass-input glass-area"
+                        placeholder="Cole aqui a lista de produtos..." required></textarea>
+                </div>
+
+                <button type="submit" class="cta-button" id="start-btn">
+                    <span>Iniciar Extração</span>
+                    <div class="shine"></div>
+                </button>
+            </form>
+        </main>
+
+        <section id="progress-section" class="hidden">
+            <div class="status-card glass-card">
+                <div class="progress-header">
+                    <span id="status-text">Iniciando...</span>
+                    <span id="progress-percent">0%</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" id="progress-bar"></div>
+                </div>
+                <div class="logs-container" id="logs-area">
+                    <!-- Logs appear here -->
+                </div>
+                <div id="result-actions" class="hidden">
+                    <a href="#" id="download-btn" class="secondary-button" target="_blank">
+                        ⬇ Baixar Arquivos (ZIP)
+                    </a>
+                    <button id="reset-btn" class="text-button">Realizar nova busca</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        const form = document.getElementById('scrape-form');
+        const mainContent = document.getElementById('main-content');
+        const progressSection = document.getElementById('progress-section');
+        const logsArea = document.getElementById('logs-area');
+        const progressBar = document.getElementById('progress-bar');
+        const statusText = document.getElementById('status-text');
+        const progressPercent = document.getElementById('progress-percent');
+        const resultActions = document.getElementById('result-actions');
+        const downloadBtn = document.getElementById('download-btn');
+        const resetBtn = document.getElementById('reset-btn');
+        const startBtn = document.getElementById('start-btn');
+
+        // Credentials Logic
+        const siteCreds = JSON.parse('{{ credentials | tojson | safe }}');
+        const siteSelect = document.getElementById('site');
+        const userInput = document.getElementById('username');
+        const passInput = document.getElementById('password');
+
+        function fillCredentials() {
+            const site = siteSelect.value;
+            if (siteCreds && siteCreds[site]) {
+                if (siteCreds[site].username) userInput.value = siteCreds[site].username;
+                if (siteCreds[site].password) passInput.value = siteCreds[site].password;
+            }
+        }
+
+        if (siteSelect) {
+            siteSelect.addEventListener('change', fillCredentials);
+            // Initial fill
+            fillCredentials();
+        }
+
+        let currentJobId = null;
+        let pollInterval = null;
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const formData = new FormData(form);
+
+            startBtn.disabled = true;
+            startBtn.innerHTML = "Iniciando...";
+
+            try {
+                const response = await fetch('/api/scrape', {
+                    method: 'POST',
+                    body: formData
+                });
+                const data = await response.json();
+
+                if (data.job_id) {
+                    currentJobId = data.job_id;
+                    startPolling();
+                    mainContent.classList.add('hidden');
+                    progressSection.classList.remove('hidden');
+                }
+            } catch (error) {
+                alert("Erro ao iniciar: " + error);
+                startBtn.disabled = false;
+                startBtn.innerHTML = "<span>Iniciar Extração</span><div class='shine'></div>";
+            }
+        });
+
+        function startPolling() {
+            pollInterval = setInterval(async () => {
+                try {
+                    const res = await fetch(`/api/progress/${currentJobId}`);
+                    const data = await res.json();
+
+                    updateUI(data);
+
+                    if (data.status === 'completed' || data.status === 'error') {
+                        clearInterval(pollInterval);
+                        finishJob(data);
+                    }
+                } catch (e) {
+                    console.error("Polling error", e);
+                }
+            }, 1000);
+        }
+
+        function updateUI(data) {
+            // Logs
+            logsArea.innerHTML = data.logs.map(log => `<div class="log-line">> ${log}</div>`).join('');
+            logsArea.scrollTop = logsArea.scrollHeight;
+
+            // Progress
+            const total = data.total || 1;
+            const pct = Math.round((data.progress / total) * 100);
+            progressBar.style.width = `${pct}%`;
+            progressPercent.innerText = `${pct}%`;
+
+            if (data.status === 'running') {
+                statusText.innerText = `Processando ${data.progress} de ${data.total}...`;
+            }
+        }
+
+        function finishJob(data) {
+            if (data.status === 'completed') {
+                statusText.innerText = "Concluído com Sucesso!";
+                progressBar.style.width = "100%";
+                progressPercent.innerText = "100%";
+                resultActions.classList.remove('hidden');
+                downloadBtn.href = `/api/download/${currentJobId}`;
+            } else {
+                statusText.innerText = "Erro durante o processamento.";
+                statusText.style.color = "#ff6b6b";
+            }
+        }
+
+        resetBtn.addEventListener('click', () => {
+            location.reload();
+        });
+    </script>
+</body>
+
+</html>

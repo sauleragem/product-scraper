@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Histórico de Produtos</title>
+    <link rel="stylesheet" href="/static/style.css?v=2">
+    <link rel="icon" type="image/png" href="/static/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="glass-container history-page">
+        <header>
+            <div class="header-nav">
+                <a href="/" class="back-link">← Voltar</a>
+                <h1>Histórico de Produtos</h1>
+            </div>
+            <p>Todos os produtos comprados (duplicatas agregadas)</p>
+        </header>
+
+        <!-- FETCH ORDERS SECTION -->
+        <div class="fetch-orders-section glass-card">
+            <h3>🔄 Buscar Compras dos Sites</h3>
+            <p class="fetch-description">Importe automaticamente todos os produtos das suas compras anteriores</p>
+
+            <div class="fetch-form">
+                <div class="form-row">
+                    <input type="text" id="fetch-username" class="glass-input" placeholder="Usuário/Email">
+                    <input type="password" id="fetch-password" class="glass-input" placeholder="Senha">
+                </div>
+                <div class="site-buttons">
+                    <button class="site-btn angel" data-site="angel">
+                        <span class="site-icon">💎</span>
+                        <span class="site-name">Angel Piercings</span>
+                    </button>
+                    <button class="site-btn infinity" data-site="infinity">
+                        <span class="site-icon">♾️</span>
+                        <span class="site-name">Infinity Piercing</span>
+                    </button>
+                    <button class="site-btn mypiercing" data-site="mypiercing">
+                        <span class="site-icon">💜</span>
+                        <span class="site-name">My Piercing</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PROGRESS MODAL -->
+        <div id="fetch-modal" class="modal hidden">
+            <div class="modal-content glass-card">
+                <h3 id="modal-title">Buscando pedidos...</h3>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" id="fetch-progress"></div>
+                </div>
+                <div class="logs-container" id="fetch-logs"></div>
+                <button id="close-modal" class="secondary-button hidden">Fechar</button>
+            </div>
+        </div>
+
+        <div class="summary-cards">
+            <div class="summary-card glass-card">
+                <span class="summary-value">{{ summary.total_products }}</span>
+                <span class="summary-label">Produtos</span>
+            </div>
+            <div class="summary-card glass-card">
+                <span class="summary-value">{{ summary.total_items }}</span>
+                <span class="summary-label">Itens Total</span>
+            </div>
+            <div class="summary-card glass-card">
+                <span class="summary-value">R$ {{ "%.2f"|format(summary.total_value) }}</span>
+                <span class="summary-label">Valor Total</span>
+            </div>
+        </div>
+
+        <div class="action-bar">
+            <a href="/api/history/export" class="cta-button export-btn" id="export-btn">
+                <span>⬇ Exportar Tudo (ZIP)</span>
+            </a>
+            <button class="secondary-button danger" id="clear-btn">
+                🗑 Limpar Histórico
+            </button>
+        </div>
+
+        {% if products %}
+        <div class="table-container glass-card">
+            <table class="products-table">
+                <thead>
+                    <tr>
+                        <th>Imagem</th>
+                        <th>SKU</th>
+                        <th>Nome</th>
+                        <th>Variação</th>
+                        <th>Qtd</th>
+                        <th>Preço Unit.</th>
+                        <th>Subtotal</th>
+                        <th>Site</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for product in products %}
+                    <tr>
+                        <td class="img-cell">
+                            {% if product.imagens and product.imagens|length > 0 %}
+                            <img src="{{ product.imagens[0] }}" alt="Produto" class="product-thumb"
+                                onerror="this.src='/static/no-image.svg'">
+                            {% else %}
+                            <div class="no-image">📷</div>
+                            {% endif %}
+                        </td>
+                        <td class="sku-cell">{{ product.sku or '-' }}</td>
+                        <td class="name-cell">{{ product.nome or 'Sem nome' }}</td>
+                        <td class="var-cell">
+                            {% if product.variacao %}
+                            {% if product.variacao.cor %}Cor: {{ product.variacao.cor }}<br>{% endif %}
+                            {% if product.variacao.tamanho %}Tam: {{ product.variacao.tamanho }}{% endif %}
+                            {% else %}
+                            -
+                            {% endif %}
+                        </td>
+                        <td class="qty-cell">{{ product.quantidade }}</td>
+                        <td class="price-cell">R$ {{ "%.2f"|format(product.preco_unitario) }}</td>
+                        <td class="subtotal-cell">R$ {{ "%.2f"|format(product.subtotal) }}</td>
+                        <td class="site-cell">{{ product.site or '-' }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+        <div class="empty-state glass-card">
+            <div class="empty-icon">📦</div>
+            <h3>Nenhum produto no histórico</h3>
+            <p>Use os botões acima para importar suas compras ou faça uma extração manual.</p>
+            <a href="/" class="secondary-button">Iniciar Extração Manual</a>
+        </div>
+        {% endif %}
+    </div>
+
+    <script>
+        // Site credentials (will be filled from prompt)
+        const siteCredentials = {
+            angel: { username: '', password: '' },
+            infinity: { username: '', password: '' },
+            mypiercing: { username: '', password: '' }
+        };
+
+        const siteNames = {
+            angel: 'Angel Piercings',
+            infinity: 'Infinity Piercing',
+            mypiercing: 'My Piercing'
+        };
+
+        const modal = document.getElementById('fetch-modal');
+        const modalTitle = document.getElementById('modal-title');
+        const fetchProgress = document.getElementById('fetch-progress');
+        const fetchLogs = document.getElementById('fetch-logs');
+        const closeModalBtn = document.getElementById('close-modal');
+        const clearBtn = document.getElementById('clear-btn');
+        const exportBtn = document.getElementById('export-btn');
+        const fetchUsername = document.getElementById('fetch-username');
+        const fetchPassword = document.getElementById('fetch-password');
+
+        // Site buttons
+        document.querySelectorAll('.site-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const site = btn.dataset.site;
+                const siteName = siteNames[site];
+
+                const username = fetchUsername.value.trim();
+                const password = fetchPassword.value.trim();
+
+                if (!username || !password) {
+                    alert('Por favor, preencha o usuário e senha antes de clicar no site.');
+                    return;
+                }
+
+                startFetchOrders(site, username, password);
+            });
+        });
+
+        async function startFetchOrders(site, username, password) {
+            console.log('[DEBUG] startFetchOrders called:', site, username);
+
+            // Show modal
+            modal.classList.remove('hidden');
+            closeModalBtn.classList.add('hidden');
+            modalTitle.textContent = `Buscando pedidos de ${siteNames[site]}...`;
+            fetchProgress.style.width = '0%';
+            fetchLogs.innerHTML = '<div class="log-line">> Conectando ao servidor...</div>';
+
+            const formData = new FormData();
+            formData.append('site', site);
+            formData.append('username', username);
+            formData.append('password', password);
+
+            console.log('[DEBUG] Sending fetch request...');
+
+            try {
+                const response = await fetch('/api/fetch-orders', {
+                    method: 'POST',
+                    body: formData
+                });
+                console.log('[DEBUG] Response received:', response.status);
+
+                const data = await response.json();
+                console.log('[DEBUG] Data:', data);
+
+                if (data.job_id) {
+                    fetchLogs.innerHTML += '<div class="log-line">> Job iniciado, aguardando...</div>';
+                    pollFetchProgress(data.job_id);
+                } else {
+                    fetchLogs.innerHTML += '<div class="log-line error">> Erro: job_id não retornado</div>';
+                    closeModalBtn.classList.remove('hidden');
+                }
+            } catch (error) {
+                console.error('[DEBUG] Fetch error:', error);
+                fetchLogs.innerHTML += `<div class="log-line error">> Erro: ${error}</div>`;
+                closeModalBtn.classList.remove('hidden');
+            }
+        }
+
+        let pollInterval = null;
+
+        function pollFetchProgress(jobId) {
+            pollInterval = setInterval(async () => {
+                try {
+                    const res = await fetch(`/api/progress/${jobId}`);
+                    const data = await res.json();
+
+                    // Update logs
+                    fetchLogs.innerHTML = data.logs.map(log =>
+                        `<div class="log-line">> ${log}</div>`
+                    ).join('');
+                    fetchLogs.scrollTop = fetchLogs.scrollHeight;
+
+                    // Update progress
+                    const total = data.total || 1;
+                    const pct = Math.round((data.progress / total) * 100);
+                    fetchProgress.style.width = `${pct}%`;
+
+                    if (data.status === 'completed' || data.status === 'error') {
+                        clearInterval(pollInterval);
+                        closeModalBtn.classList.remove('hidden');
+
+                        if (data.status === 'completed') {
+                            modalTitle.textContent = '✅ Busca concluída!';
+                            fetchProgress.style.width = '100%';
+                        } else {
+                            modalTitle.textContent = '❌ Erro na busca';
+                        }
+                    }
+                } catch (e) {
+                    console.error('Poll error', e);
+                }
+            }, 1000);
+        }
+
+        closeModalBtn.addEventListener('click', () => {
+            modal.classList.add('hidden');
+            if (pollInterval) clearInterval(pollInterval);
+            location.reload();
+        });
+
+        clearBtn.addEventListener('click', async () => {
+            if (!confirm('Tem certeza que deseja limpar todo o histórico? Esta ação não pode ser desfeita.')) {
+                return;
+            }
+            try {
+                const response = await fetch('/api/history', { method: 'DELETE' });
+                if (response.ok) {
+                    location.reload();
+                } else {
+                    alert('Erro ao limpar histórico');
+                }
+            } catch (e) {
+                alert('Erro: ' + e);
+            }
+        });
+
+        exportBtn.addEventListener('click', (e) => {
+            const btn = e.currentTarget;
+            btn.innerHTML = '<span>Gerando ZIP...</span>';
+            btn.style.pointerEvents = 'none';
+            setTimeout(() => {
+                btn.innerHTML = '<span>⬇ Exportar Tudo (ZIP)</span>';
+                btn.style.pointerEvents = 'auto';
+            }, 3000);
+        });
+    </script>
+</body>
+
+</html>
